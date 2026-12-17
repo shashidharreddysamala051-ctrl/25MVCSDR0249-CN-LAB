@@ -1,7 +1,7 @@
 import socket
 
 # Server IP address and port number
-HOST = "127.0.0.1"
+HOST = "127.0
 PORT = 5000
 
 # Create a TCP socket
